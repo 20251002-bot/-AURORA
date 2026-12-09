@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AURORA 極光音響｜官方旗艦體驗館</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    /* 體驗館專屬微調元件 */
+    .swatches{display:flex;align-items:center;gap:12px;margin-bottom:26px}
+    .swatches span{font-size:.85rem;color:var(--dim)}
+    .swatch{width:28px;height:28px;border-radius:50%;border:2px solid transparent;cursor:pointer;transition:.2s}
+    .swatch.active{border-color:#fff;transform:scale(1.15)}
+    .code{margin-top:22px;font-size:.85rem;color:var(--dim)}
+    .code b{color:var(--c1);border:1px dashed var(--c1);padding:2px 10px;border-radius:6px;letter-spacing:1px;cursor:pointer}
+    .specs{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;text-align:center;margin-bottom:36px}
+    .specs div{background:var(--bg2);border:1px solid var(--border);border-radius:16px;padding:22px 10px}
+    .specs b{display:block;font-size:1.7rem;background:linear-gradient(90deg,var(--c1),var(--c2));-webkit-background-clip:text;background-clip:text;color:transparent}
+    .specs small{color:var(--dim);font-size:.78rem}
+    table{width:100%;border-collapse:collapse;font-size:.9rem}
+    th,td{padding:14px 12px;text-align:left;border-bottom:1px solid var(--border)}
+    th{color:var(--c1);font-weight:600;font-size:.82rem;letter-spacing:1px}
+    td:last-child{color:var(--dim)}
+    tr:hover td{background:var(--card)}
+    .hl{color:var(--c1);font-weight:700}
+    .story{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
+    .story blockquote{border-left:3px solid var(--c1);padding-left:22px;font-size:1.1rem;line-height:1.9;color:#cfcfe0}
+    .timeline{margin-top:26px;display:grid;gap:14px}
+    .timeline div{display:flex;gap:14px;font-size:.88rem;color:var(--dim)}
+    .timeline b{color:var(--c1);min-width:52px}
+    .warranty{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:34px auto;max-width:780px}
+    .warranty div{background:rgba(255,255,255,.03);border:1px solid #23233a;border-radius:14px;padding:16px}
+    .warranty b{display:block;color:var(--c1);font-size:.95rem;margin-bottom:4px}
+    .warranty span{font-size:.8rem;color:var(--dim)}
+    .timer{display:inline-flex;gap:12px;margin:18px 0 28px;background:var(--bg);padding:12px 24px;border-radius:16px;border:1px solid #23233a}
+    .timer div{text-align:center;min-width:48px}
+    .timer b{display:block;font-size:1.5rem;color:var(--c3)}
+    .timer small{font-size:.7rem;color:var(--dim)}
+    .final{text-align:center;background:linear-gradient(135deg,#12121f,#0d0d1a);border-radius:26px;padding:60px 30px;border:1px solid #23233a}
+    .qr-box{margin:28px auto 0;display:inline-flex;flex-direction:column;align-items:center;background:#fff;padding:14px;border-radius:16px}
+    .qr-box img{width:130px;height:130px;display:block}
+    .qr-box span{color:#07070f;font-size:.75rem;font-weight:700;margin-top:8px}
+    @media(max-width:860px){.story,.specs,.warranty{grid-template-columns:1fr 1fr}}
+    @media(max-width:540px){.story,.warranty{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="wrap">
+      <a href="index.html" class="logo">AURORA</a>
+      <ul class="nav-links">
+        <li><a href="index.html">首頁</a></li>
+        <li><a href="aurora.htm" class="active">旗艦體驗館</a></li>
+        <li><a href="products.html">產品介紹</a></li>
+        <li><a href="contact.html">聯絡我們</a></li>
+      </ul>
+      <a href="products.html" class="btn">立即選購</a>
+    </div>
+  </nav>
+
+  <!-- 1. HERO -->
+  <section id="top" style="border:none"><div class="wrap hero">
+    <div>
+      <span class="tag">2026 全新旗艦體驗館</span>
+      <h1>AURORA 極光音響<br><span>讓每個音符精準觸動心弦</span></h1>
+      <p>360° 環繞聲場 × 混合式主動降噪 × 36 小時超長續航。不只是耳機，而是一個可以隨時切換的私人聲音空間。</p>
+      <div class="swatches">
+        <span>選擇配色：</span>
+        <button class="swatch active" style="background:linear-gradient(135deg,#00e5c0,#7b5cff)" onclick="setTheme('#00e5c0','#7b5cff','#ff5c8a','極光漸層 · Aurora Green',this)" title="極光漸層"></button>
+        <button class="swatch" style="background:linear-gradient(135deg,#4f8cff,#1e293b)" onclick="setTheme('#4f8cff','#64748b','#38bdf8','午夜星曜 · Midnight Black',this)" title="午夜星曜"></button>
+        <button class="swatch" style="background:linear-gradient(135deg,#e2e8f0,#94a3b8)" onclick="setTheme('#e2e8f0','#94a3b8','#38bdf8','冰川流銀 · Glacier Silver',this)" title="冰川流銀"></button>
+        <span id="colorName" style="color:var(--c1);font-weight:600">極光漸層 · Aurora Green</span>
+      </div>
+      <div class="cta">
+        <a class="btn" href="products.html">前往產品頁選購 NT$ 8,990</a>
+        <a class="btn ghost" href="#feature">探索產品亮點</a>
+      </div>
+      <div class="code">限時 88 折優惠碼（點擊複製）：<b onclick="copyCode('AURORA88')">AURORA88</b></div>
+    </div>
+    <div class="stage">
+      <div class="orb"></div><div class="ring"></div><div class="ring"></div>
+      <div class="stage-label" id="stageLabel">AURORA PRO · 360° SPATIAL</div>
+    </div>
+  </div></section>
+
+  <!-- 2. 品牌故事 -->
+  <section id="story"><div class="wrap">
+    <span class="tag">01 · BRAND STORY</span>
+    <h2 class="section-title">品牌故事</h2>
+    <p class="section-sub">為什麼會有 AURORA 極光音響</p>
+    <div class="story">
+      <blockquote>「我們發現都市人每日平均配戴耳機超過 4 小時，但很少人真正享受過一段完全安靜的時間。AURORA 想做的，是讓你隨時可以關上世界的門，進入屬於自己的私人聲音空間。」</blockquote>
+      <div class="timeline">
+        <div><b>2023</b><span>團隊成立，專注聲學演算法與空間音訊研發</span></div>
+        <div><b>2024</b><span>第一代雙饋式混合主動降噪技術定型</span></div>
+        <div><b>2025</b><span>360° 環繞聲場專利通過聲學實驗室測試</span></div>
+        <div><b>2026</b><span>AURORA 極光音響旗艦版正式推出</span></div>
+      </div>
+    </div>
+  </div></section>
+
+  <!-- 3. 三大亮點 -->
+  <section id="feature"><div class="wrap">
+    <span class="tag">02 · HIGHLIGHTS</span>
+    <h2 class="section-title">三大核心亮點</h2>
+    <p class="section-sub">三個理由，讓你一聽就愛上</p>
+    <div class="grid g3">
+      <div class="card"><div class="ico">🌀</div><h3>360° 環繞聲場</h3><p>專利聲學腔體配合雙單體對稱設計，聲音不再只是從左右兩邊傳來，而是包圍整個頭部，聆聽現場錄音猶如置身舞台中央。</p></div>
+      <div class="card"><div class="ico">🔇</div><h3>-42dB 混合式降噪</h3><p>前饋＋反饋雙麥克風架構，每秒採樣 48,000 次環境噪音。捷運、機艙、辦公室的低頻恆定噪音，一戴即刻消失。</p></div>
+      <div class="card"><div class="ico">🔋</div><h3>36 小時超長續航</h3><p>耳機本體 9 小時，搭配充電盒總共 36 小時。出差一週無需帶充電線，快充 10 分鐘即可聆聽 3 小時。</p></div>
+    </div>
+  </div></section>
+
+  <!-- 4. 規格快覽 -->
+  <section id="tech"><div class="wrap">
+    <span class="tag">03 · SPECIFICATIONS</span>
+    <h2 class="section-title">技術規格拆解</h2>
+    <p class="section-sub">用硬實力說話的聲學架構</p>
+    <div class="specs">
+      <div><b>360°</b><small>環繞聲場</small></div>
+      <div><b>36h</b><small>總續航力</small></div>
+      <div><b>10min</b><small>快充 = 3 小時</small></div>
+      <div><b>-42dB</b><small>降噪深度</small></div>
+    </div>
+    <div class="grid g2">
+      <div class="card"><h3>聲學單體</h3><p>10mm 鈦鍍膜動圈單體<br>頻率響應 20Hz–40kHz<br>支援 LDAC / AAC / SBC 高清編碼</p></div>
+      <div class="card"><h3>無線連接</h3><p>藍牙 5.3 旗艦晶片<br>遊戲模式延遲低至 38ms<br>支援雙設備無縫切換連線</p></div>
+      <div class="card"><h3>高清通話</h3><p>6 麥克風波束成形陣列<br>AI 人聲分離降噪演算法<br>抗風噪物理導流結構</p></div>
+      <div class="card"><h3>人體工學工藝</h3><p>IPX5 級別防水防汗<br>單耳僅重 4.7g 無感配戴<br>附贈記憶海綿耳塞（S/M/L 三尺寸）</p></div>
+    </div>
+  </div></section>
+
+  <!-- 5. 使用場景 -->
+  <section id="scene"><div class="wrap">
+    <span class="tag">04 · USE CASES</span>
+    <h2 class="section-title">四大使用場景</h2>
+    <p class="section-sub">一日 24 小時，每個時刻都派上用場</p>
+    <div class="grid g4">
+      <div class="card"><div class="ico">🏠</div><h3>居家</h3><p>追劇、遊戲、遠距會議。360° 聲場讓電影對白與背景音效層次分明。</p></div>
+      <div class="card"><div class="ico">🚇</div><h3>通勤</h3><p>捷運低頻轟鳴是降噪最強考驗，-42dB 深度能將車廂噪音降至最低。</p></div>
+      <div class="card"><div class="ico">💼</div><h3>辦公</h3><p>開放式辦公室最難專注。降噪與通透模式一鍵切換，會議通話無需摘下耳機。</p></div>
+      <div class="card"><div class="ico">🏃</div><h3>運動</h3><p>IPX5 防汗防水，4.7g 輕量設計跑跳不脫落。記憶海綿貼合耳道，長跑也舒適。</p></div>
+    </div>
+  </div></section>
+
+  <!-- 6. 對比表 -->
+  <section id="compare"><div class="wrap">
+    <span class="tag">05 · COMPARISON</span>
+    <h2 class="section-title">市面同級產品比較</h2>
+    <p class="section-sub">同樣預算，規格差距一目瞭然</p>
+    <table>
+      <tr><th>項目</th><th>AURORA 極光 Pro</th><th>一般旗艦款</th><th>入門款</th></tr>
+      <tr><td>續航（含充電盒）</td><td class="hl">36 小時</td><td>24–30 小時</td><td>15–20 小時</td></tr>
+      <tr><td>降噪深度</td><td class="hl">-42dB</td><td>-35dB</td><td>-25dB</td></tr>
+      <tr><td>聲場</td><td class="hl">360° 環繞</td><td>立體聲</td><td>立體聲</td></tr>
+      <tr><td>快充</td><td class="hl">10 分鐘 / 3 小時</td><td>10 分鐘 / 1 小時</td><td>無</td></tr>
+      <tr><td>編碼支援</td><td class="hl">LDAC 高清</td><td>AAC</td><td>SBC</td></tr>
+      <tr><td>防水等級</td><td class="hl">IPX5</td><td>IPX4</td><td>無</td></tr>
+      <tr><td>建議售價</td><td class="hl">NT$ 8,990</td><td>NT$ 12,000+</td><td>NT$ 2,500–3,500</td></tr>
+    </table>
+  </div></section>
+
+  <!-- 7. 售後與促單 CTA -->
+  <section id="buy" style="border:none"><div class="wrap">
+    <div class="final">
+      <span class="tag">LIMITED OFFER</span>
+      <h2 class="section-title" style="font-size:2.2rem">立即開啟你的私人聲音空間</h2>
+      <p class="section-sub" style="margin-bottom:10px">極光 Pro 原價 NT$ 8,990 · 輸入優惠碼 <b style="color:var(--c1)">AURORA88</b> 享 88 折（折實 NT$ 7,911）</p>
+      <div class="timer">
+        <div><b id="th">02</b><small>小時</small></div>
+        <div><b id="tm">45</b><small>分鐘</small></div>
+        <div><b id="ts">18</b><small>秒</small></div>
+      </div>
+      <div class="warranty">
+        <div><b>🛡️ 12 個月原廠保固</b><span>非人為損壞一換一服務</span></div>
+        <div><b>🔄 30 日無理由退換</b><span>拆封試聽不滿意包退包換</span></div>
+        <div><b>🎧 終身技術支援</b><span>專屬客服一對一調音指導</span></div>
+      </div>
+      <div style="display:flex;gap:14px;justify-content:center;flex-wrap:wrap">
+        <a class="btn" href="products.html" onclick="copyCode('AURORA88')">複製優惠碼並前往選購</a>
+        <a class="btn ghost" href="contact.html">預約門市試聽</a>
+      </div>
+      <div class="qr-box">
+        <img id="qrImg" src="" alt="掃描進入網頁">
+        <span>掃描 QR Code 手機同步瀏覽</span>
+      </div>
+    </div>
+  </div></section>
+
+  <footer>
+    <div class="wrap">© 2026 AURORA AUDIO 極光音響. All Rights Reserved.</div>
+  </footer>
+
+  <div class="toast" id="toast">已複製優惠碼：AURORA88</div>
+
+  <script>
+    function setTheme(c1, c2, c3, name, el) {
+      document.documentElement.style.setProperty('--c1', c1);
+      document.documentElement.style.setProperty('--c2', c2);
+      document.documentElement.style.setProperty('--c3', c3);
+      document.getElementById('colorName').textContent = name;
+      document.getElementById('stageLabel').textContent = name.toUpperCase();
+      document.querySelectorAll('.swatch').forEach(s => s.classList.remove('active'));
+      el.classList.add('active');
+    }
+
+    function copyCode(code) {
+      if (navigator.clipboard) navigator.clipboard.writeText(code).catch(()=>{});
+      const t = document.getElementById('toast');
+      t.textContent = '已複製優惠碼：' + code + '（結帳享 88 折）';
+      t.classList.add('show');
+      setTimeout(() => t.classList.remove('show'), 2800);
+    }
+
+    let totalSeconds = 2 * 3600 + 45 * 60 + 18;
+    setInterval(() => {
+      if (totalSeconds <= 0) return;
+      totalSeconds--;
+      document.getElementById('th').textContent = String(Math.floor(totalSeconds / 3600)).padStart(2, '0');
+      document.getElementById('tm').textContent = String(Math.floor((totalSeconds % 3600) / 60)).padStart(2, '0');
+      document.getElementById('ts').textContent = String(totalSeconds % 60).padStart(2, '0');
+    }, 1000);
+
+    const pageUrl = window.location.href.startsWith('http') ? window.location.href : 'https://aurora-audio.tw';
+    document.getElementById('qrImg').src = 'https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=' + encodeURIComponent(pageUrl);
+  </script>
+</body>
+</html>
