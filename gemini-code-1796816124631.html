@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AURORA 極光音響｜官方首頁</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="wrap">
+      <a href="index.html" class="logo">AURORA</a>
+      <ul class="nav-links">
+        <li><a href="index.html" class="active">首頁</a></li>
+        <li><a href="aurora.htm">旗艦體驗館</a></li>
+        <li><a href="products.html">產品介紹</a></li>
+        <li><a href="contact.html">聯絡我們</a></li>
+      </ul>
+      <a href="products.html" class="btn">立即選購</a>
+    </div>
+  </nav>
+
+  <main>
+    <!-- Hero 區塊 -->
+    <section style="border:none">
+      <div class="wrap hero">
+        <div>
+          <span class="tag">AURORA AUDIO · 2026</span>
+          <h1>極光音響<br><span>沉浸式科技美學</span></h1>
+          <p>搭載 360° 環繞音場與自適應混合主動降噪，讓每個音符都精準觸動心弦，隨時開啟屬於你的私人聲音空間。</p>
+          <div class="cta">
+            <a href="aurora.htm" class="btn">進入旗艦體驗館</a>
+            <button id="offerBtn" class="btn ghost">✨ 領取 88 折優惠</button>
+          </div>
+        </div>
+        <div class="stage">
+          <div class="orb"></div>
+          <div class="ring"></div>
+          <div class="ring"></div>
+          <div class="stage-label">AURORA · IMMERSIVE SOUND</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 圖片輪播 -->
+    <section>
+      <div class="wrap">
+        <span class="tag">GALLERY</span>
+        <h2 class="section-title">極光系列 · 光影隨行</h2>
+        <p class="section-sub">極簡聲學工藝與日常美學的完美融合</p>
+        <div class="carousel">
+          <div class="carousel-track" id="carouselTrack">
+            <div class="carousel-slide"><img src="https://picsum.photos/id/104/1200/500?grayscale" alt="極光音響情境1"></div>
+            <div class="carousel-slide"><img src="https://picsum.photos/id/26/1200/500?grayscale" alt="極光音響情境2"></div>
+            <div class="carousel-slide"><img src="https://picsum.photos/id/96/1200/500?grayscale" alt="極光音響情境3"></div>
+          </div>
+          <button class="carousel-btn prev" id="prevBtn">❮</button>
+          <button class="carousel-btn next" id="nextBtn">❯</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 三大特色 -->
+    <section style="border:none">
+      <div class="wrap">
+        <span class="tag">FEATURES</span>
+        <h2 class="section-title">核心聲學科技</h2>
+        <p class="section-sub">專為挑剔雙耳打造的旗艦配置</p>
+        <div class="grid g3">
+          <div class="card">
+            <div class="ico">🎧</div>
+            <h3>-42dB 自適應降噪</h3>
+            <p>雙饋式麥克風每秒採樣 48,000 次環境音，自動調整降噪深度。</p>
+          </div>
+          <div class="card">
+            <div class="ico">🔋</div>
+            <h3>36 小時超長續航</h3>
+            <p>支援極速快充，充電 10 分鐘即可享受 3 小時不間斷音樂。</p>
+          </div>
+          <div class="card">
+            <div class="ico">🌀</div>
+            <h3>360° 環繞聲場</h3>
+            <p>專利聲學腔體與對稱雙單體設計，重現如臨現場的立體音場。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">© 2026 AURORA AUDIO 極光音響. All Rights Reserved.</div>
+  </footer>
+
+  <div class="toast" id="toast">已複製優惠碼：AURORA88</div>
+  <script src="script.js"></script>
+</body>
+</html>
