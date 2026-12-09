@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AURORA 極光音響｜聯絡我們</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="wrap">
+      <a href="index.html" class="logo">AURORA</a>
+      <ul class="nav-links">
+        <li><a href="index.html">首頁</a></li>
+        <li><a href="aurora.htm">旗艦體驗館</a></li>
+        <li><a href="products.html">產品介紹</a></li>
+        <li><a href="contact.html" class="active">聯絡我們</a></li>
+      </ul>
+      <a href="products.html" class="btn">立即選購</a>
+    </div>
+  </nav>
+
+  <main>
+    <section style="border:none">
+      <div class="wrap">
+        <span class="tag">CONTACT US</span>
+        <h1 class="section-title">聯絡我們與門市試聽</h1>
+        <p class="section-sub">有任何產品諮詢、商務合作或想預約旗艦店試聽，歡迎隨時與我們聯繫。</p>
+
+        <div class="grid g2" style="align-items:start">
+          <!-- 聯絡表單 -->
+          <form id="contactForm" class="card">
+            <div class="form-group">
+              <label for="name">您的姓名</label>
+              <input type="text" id="name" name="name" placeholder="請輸入您的姓名" required>
+            </div>
+
+            <div class="form-group">
+              <label for="email">電子郵件</label>
+              <input type="email" id="email" name="email" placeholder="example@mail.com" required>
+            </div>
+
+            <div class="form-group">
+              <label for="message">訊息內容 / 預約型號</label>
+              <textarea id="message" name="message" rows="5" placeholder="請輸入您的問題，或註明想預約試聽的型號與時段..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn" style="width:100%">送出訊息</button>
+            <p id="formFeedback" style="margin-top:14px; text-align:center; font-size:0.9rem;"></p>
+          </form>
+
+          <!-- 聯絡資訊 -->
+          <div class="card">
+            <span class="tag">HEADQUARTERS</span>
+            <h3 style="font-size:1.4rem; margin-bottom:16px">AURORA 極光音響旗艦總部</h3>
+            <p style="margin-bottom:10px">📍 地址：台北市信義區極光路 88 號 1 樓</p>
+            <p style="margin-bottom:10px">📞 電話：02-2720-8888</p>
+            <p style="margin-bottom:10px">✉️ 信箱：hello@aurora-audio.tw</p>
+            <p style="margin-bottom:20px">🕒 營業時間：週一至週日 11:00 – 21:30</p>
+            <div style="border-top:1px solid var(--border); padding-top:18px; display:flex; gap:12px; flex-wrap:wrap">
+              <a href="aurora.htm" class="btn ghost">查看旗艦規格</a>
+              <a href="products.html" class="btn ghost">瀏覽全系列</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">© 2026 AURORA AUDIO 極光音響. All Rights Reserved.</div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
